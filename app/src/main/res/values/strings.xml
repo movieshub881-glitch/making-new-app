@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NovaHelper</string>
+    <string name="nova_accessibility_description">Allows NovaHelper to read visible screen elements and perform tap, scroll, text input, and navigation actions on your behalf.</string>
+</resources>
